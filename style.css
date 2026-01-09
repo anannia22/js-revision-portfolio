@@ -1,0 +1,248 @@
+/* ================================
+   Global Styles
+================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    scroll-behavior: smooth;
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: #2b2b2b;
+    background: #f7f4fc; /* light lavender background */
+}
+
+/* ================================
+   Navbar
+================================ */
+.navbar {
+    padding: 12px 0;
+    background: linear-gradient(90deg, #b39ddb, #9575cd);
+}
+
+.navbar-brand {
+    font-size: 1.6rem;
+    letter-spacing: 1px;
+    color: #fff;
+}
+
+.nav-link {
+    font-weight: 500;
+    color: #ede7f6;
+}
+
+.nav-link:hover {
+    color: #65147e77 !important;
+}
+
+/* ================================
+   Hero Section
+================================ */
+.hero {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #d1c4e9, #b39ddb, #9575cd);
+    background-size: 300% 300%;
+    animation: gradientMove 12s ease infinite;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    padding-top: 70px;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.hero h1 {
+    font-weight: 800;
+    text-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.hero span {
+    color: #45134e;
+}
+
+.hero p {
+    max-width: 620px;
+    margin: 10px auto 0;
+    opacity: 0.9;
+}
+
+/* ================================
+   Sections
+================================ */
+.section {
+    padding: 45px 0;
+}
+
+/* Section Headings */
+section h2 {
+    font-weight: 800;
+    color: #5e35b1;
+    text-align: center;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+section h2::after {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 4px;
+    background: linear-gradient(90deg, #b39ddb, #9575cd);
+    margin: 8px auto 0;
+    border-radius: 4px;
+}
+
+/* Sub headings */
+section h4,
+section h5 {
+    font-weight: 600;
+    color: #5e35b1;
+}
+
+/* ================================
+   About Section
+================================ */
+#about {
+    background: linear-gradient(180deg, #f3e5f5, #ede7f6);
+}
+
+#about p {
+    font-size: 1.05rem;
+    color: #6a1b9a;
+}
+
+/* ================================
+   Education & Internship Cards
+================================ */
+#education {
+    background: linear-gradient(180deg, #e1bee7, #d1c4e9);
+}
+
+#education .card {
+    border: none;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #e1bee7, #d1c4e9);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#education .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+}
+
+/* ================================
+   Skills Cards
+================================ */
+#skills .card {
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    background: #b815d1;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#skills .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* ================================
+   Projects Cards
+================================ */
+#projects {
+    background: linear-gradient(180deg, #8e67c9, #5227a2);
+}
+
+#projects .card {
+    border: none;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #ede7f6, #4b3277);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#projects .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+#projects input,
+#projects button {
+    border-radius: 8px;
+}
+
+/* ================================
+   To-Do List Items
+================================ */
+#taskList {
+    list-style: none;
+    padding: 0;
+}
+
+#taskList li {
+    background: linear-gradient(90deg, #f3e5f5, #e1bee7);
+    padding: 10px;
+    margin-bottom: 6px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#taskList li:hover {
+    transform: translateX(6px);
+    background: linear-gradient(90deg, #e1bee7, #d1c4e9);
+}
+
+/* ================================
+   Contact Section
+================================ */
+#contact {
+    background: linear-gradient(135deg, #9575cd, #b39ddb);
+}
+
+#contact h2 {
+    color: #fff;
+}
+
+#contact h2::after {
+    background: linear-gradient(90deg, #33c220, #5722a7);
+}
+
+#contact input,
+#contact textarea {
+    border-radius: 8px;
+}
+
+/* ================================
+   Footer
+================================ */
+footer {
+    font-size: 0.85rem;
+    background: #7e57c2;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+}
+
+/* ================================
+   Responsive
+================================ */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .section {
+        padding: 35px 0;
+    }
+}
